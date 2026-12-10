@@ -1,7 +1,7 @@
 {
   "dealership": "Chilliwack Ford",
-  "generated_at": "2026-11-18T19:03:36",
-  "vehicle_count": 45,
+  "generated_at": "2026-12-10T11:42:50",
+  "vehicle_count": 46,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -18,21 +18,15 @@
       "condition": "used"
     },
     {
-      "name": "Used2023\n\t\t\t\t\t\t\t\tFord",
-      "vin": "1FTEW1E81PFC82875",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-ford-mirror/used/8cfa8331e185.html",
-      "condition": "used"
-    },
-    {
-      "name": "Used2023\n\t\t\t\t\t\t\t\tToyota",
-      "vin": "3TYCZ5AN6PT118088",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-ford-mirror/used/9afaabb6d424.html",
+      "name": "Used2024\n\t\t\t\t\t\t\t\tFord",
+      "vin": "3FMCR9C61RRF10857",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-ford-mirror/used/5c47b38ae73a.html",
       "condition": "used"
     },
     {
       "name": "Used2024\n\t\t\t\t\t\t\t\tFord",
-      "vin": "3FMCR9C61RRF10857",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-ford-mirror/used/5c47b38ae73a.html",
+      "vin": "1FDXE4FN8RDD14393",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-ford-mirror/used/a7ee6b65ccd7.html",
       "condition": "used"
     },
     {
@@ -55,12 +49,6 @@
     },
     {
       "name": "Used2024\n\t\t\t\t\t\t\t\tFord",
-      "vin": "3FTTW8S96RRB22400",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-ford-mirror/used/a119d733e563.html",
-      "condition": "used"
-    },
-    {
-      "name": "Used2024\n\t\t\t\t\t\t\t\tFord",
       "vin": "1FTER4PH7RLE22597",
       "url": "https://willyml1979-dotcom.github.io/chilliwack-ford-mirror/used/f57a247dcebc.html",
       "condition": "used"
@@ -69,6 +57,18 @@
       "name": "Used2024\n\t\t\t\t\t\t\t\tFord",
       "vin": "1FT8W3BM0REC45738",
       "url": "https://willyml1979-dotcom.github.io/chilliwack-ford-mirror/used/f1132395ec0e.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used2024\n\t\t\t\t\t\t\t\tFord",
+      "vin": "1FT8W3BT5RED61654",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-ford-mirror/used/03063932dcc3.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used2025\n\t\t\t\t\t\t\t\tFord",
+      "vin": "1FMDE7BH6SLB28206",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-ford-mirror/used/d45725539419.html",
       "condition": "used"
     },
     {
@@ -91,8 +91,14 @@
     },
     {
       "name": "Used2026\n\t\t\t\t\t\t\t\tFord",
-      "vin": "1FTER4PH6TLE16796",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-ford-mirror/used/582fb63f433a.html",
+      "vin": "1FT7W2AA0TEC67128",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-ford-mirror/used/e7f77727fee7.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used2026\n\t\t\t\t\t\t\t\tRam",
+      "vin": "3C63RRJLXTG252037",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-ford-mirror/used/0ffda0a6e071.html",
       "condition": "used"
     },
     {
