@@ -1,6 +1,6 @@
 {
   "dealership": "Chilliwack Ford",
-  "generated_at": "2026-12-10T11:42:50",
+  "generated_at": "2026-12-10T11:49:32",
   "vehicle_count": 46,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -145,6 +145,12 @@
     },
     {
       "name": "New2027\n\t\t\t\t\t\t\t\tFord",
+      "vin": "1FMUK8KH0VGA84411",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-ford-mirror/new/0e3063b1357f.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027\n\t\t\t\t\t\t\t\tFord",
       "vin": "1FT8W3BM5VEC19629",
       "url": "https://willyml1979-dotcom.github.io/chilliwack-ford-mirror/new/35e44c71b240.html",
       "condition": "new"
@@ -181,18 +187,6 @@
     },
     {
       "name": "New2027\n\t\t\t\t\t\t\t\tFord",
-      "vin": "1FT8W3BM0VEC19831",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-ford-mirror/new/4f60293d979d.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2027\n\t\t\t\t\t\t\t\tFord",
-      "vin": "1FT8W3BM8VEC20919",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-ford-mirror/new/73cce93ab533.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2027\n\t\t\t\t\t\t\t\tFord",
       "vin": "1FT8W3BMXVEC56756",
       "url": "https://willyml1979-dotcom.github.io/chilliwack-ford-mirror/new/7de62e4423e2.html",
       "condition": "new"
@@ -201,18 +195,6 @@
       "name": "New2027\n\t\t\t\t\t\t\t\tFord",
       "vin": "1FT8W3BM3VEC31634",
       "url": "https://willyml1979-dotcom.github.io/chilliwack-ford-mirror/new/9a097d68d385.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2027\n\t\t\t\t\t\t\t\tFord",
-      "vin": "1FT8W3BM6VEC00801",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-ford-mirror/new/20ed2b4cfc75.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2027\n\t\t\t\t\t\t\t\tFord",
-      "vin": "1FT8W3BM5VEC26452",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-ford-mirror/new/9c3c7da9988f.html",
       "condition": "new"
     },
     {
@@ -229,8 +211,8 @@
     },
     {
       "name": "New2027\n\t\t\t\t\t\t\t\tFord",
-      "vin": "1FT8W3BM6VEC49013",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-ford-mirror/new/05d34cc96f11.html",
+      "vin": "1FT8W3BMXVEC99414",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-ford-mirror/new/c870b95c200a.html",
       "condition": "new"
     },
     {
@@ -265,12 +247,6 @@
     },
     {
       "name": "New2027\n\t\t\t\t\t\t\t\tFord",
-      "vin": "1FTBW3UG9VKA36846",
-      "url": "https://willyml1979-dotcom.github.io/chilliwack-ford-mirror/new/8520e687c2a9.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2027\n\t\t\t\t\t\t\t\tFord",
       "vin": "1FTYE1Y85VKA24830",
       "url": "https://willyml1979-dotcom.github.io/chilliwack-ford-mirror/new/81f8f146397e.html",
       "condition": "new"
@@ -279,6 +255,30 @@
       "name": "New2027\n\t\t\t\t\t\t\t\tFord",
       "vin": "1FTBR2YG2VKA01951",
       "url": "https://willyml1979-dotcom.github.io/chilliwack-ford-mirror/new/4d19ea0ccb3a.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027\n\t\t\t\t\t\t\t\tFord",
+      "vin": "1FTBR2C85VKA42137",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-ford-mirror/new/d2a72cda348a.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027\n\t\t\t\t\t\t\t\tFord",
+      "vin": "1FTBW3UG1VKA42642",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-ford-mirror/new/4c11768faf24.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027\n\t\t\t\t\t\t\t\tFord",
+      "vin": "1FTBW3UG9VKA42145",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-ford-mirror/new/32ad75aedf36.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2027\n\t\t\t\t\t\t\t\tFord",
+      "vin": "1FBAX9CG1VKA37491",
+      "url": "https://willyml1979-dotcom.github.io/chilliwack-ford-mirror/new/b81dfbd632c6.html",
       "condition": "new"
     }
   ]
